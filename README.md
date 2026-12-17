@@ -1,13 +1,10 @@
 # Companion Lab 0.1.0 — Mode A
 
-Browser companion for the Mode A experiments in this repository,
-[Mastering Small Language Models for Agentic AI](https://github.com/ava-orange-education/Mastering-Small-Language-Models-for-Agentic-AI).
+Browser companion for the Mode A experiments in *Ultimate Transformer Models for Compact and Agentic AI Systems*. The source is in the AVA repository [Mastering-Small-Language-Models-for-Agentic-AI](https://github.com/ava-orange-education/Mastering-Small-Language-Models-for-Agentic-AI).
 
 The lab lists 21 units, from Chapter 1 through Chapter 18 and then Appendix A, B, and C. Each of the 103 Mode A experiments has a packaged synthetic preset, editable inputs, and a Run button. Mode B, Mode C, model weights, and notebooks are not part of this tree.
 
 The lab is covered by the MIT license in `LICENSE`. Copyright (c) 2026 ava-orange-education.
-
-The `description` field in `pyproject.toml` still says “Interactive companion lab for Ultimate Transformer Models for Compact and Agentic AI Systems.” That working title does not match the repository name. It is unchanged from the qualified source so the published tree stays identical to the source that produced the qualified wheel.
 
 ## Verified on Windows 11 with Ubuntu on WSL2
 
