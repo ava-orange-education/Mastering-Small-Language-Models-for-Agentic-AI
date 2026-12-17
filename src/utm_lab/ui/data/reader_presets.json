@@ -1,0 +1,2896 @@
+{
+  "appa.finite_indexed_aggregation": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "values": [
+          2,
+          -3,
+          5,
+          5
+        ]
+      }
+    }
+  ],
+  "appa.finite_mapping_properties": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "codomain_ids": [
+          "x"
+        ],
+        "domain_ids": [
+          "a",
+          "b"
+        ],
+        "pairs": [
+          {
+            "codomain_id": "x",
+            "domain_id": "a"
+          }
+        ]
+      }
+    }
+  ],
+  "appa.finite_set_operations": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "left_values": [
+          1,
+          2,
+          3
+        ],
+        "right_values": [
+          3,
+          4,
+          5
+        ],
+        "universe_values": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    }
+  ],
+  "appa.planar_rotation_equivalence": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "angle_deg": 90,
+        "vector": [
+          0.7071067811865476,
+          0.7071067811865476
+        ]
+      }
+    }
+  ],
+  "appa.vector_distance_and_angle": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "u": [
+          3,
+          4
+        ],
+        "v": [
+          4,
+          3
+        ]
+      }
+    }
+  ],
+  "appb.linear_map_basis_and_probes": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "inputs": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "weights": [
+          [
+            2,
+            -1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            4,
+            1
+          ]
+        ]
+      }
+    }
+  ],
+  "appb.linear_map_image_and_kernel": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "weights": [
+          [
+            2
+          ],
+          [
+            1
+          ]
+        ]
+      }
+    }
+  ],
+  "appb.qkv_projection_shape_ledger": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "inputs": [
+          [
+            1,
+            2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "key_weights": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        "query_weights": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "value_weights": [
+          [
+            2
+          ],
+          [
+            -1
+          ]
+        ]
+      }
+    }
+  ],
+  "appb.rectangular_matrix_product": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "left": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "right": [
+          [
+            5,
+            7
+          ],
+          [
+            6,
+            8
+          ]
+        ]
+      }
+    }
+  ],
+  "appb.vector_projection_and_residual": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "direction": [
+          1,
+          1
+        ],
+        "x": [
+          1,
+          0
+        ]
+      }
+    }
+  ],
+  "appc.autoregressive_sequence_factorization": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "conditional_masses_bps": [
+          [
+            0,
+            10000
+          ],
+          [
+            2500,
+            7500
+          ],
+          [
+            5000,
+            5000
+          ]
+        ],
+        "observed_ids": [
+          11,
+          3,
+          11
+        ],
+        "score_mask": [
+          false,
+          true,
+          true
+        ],
+        "vocabulary_ids": [
+          11,
+          3
+        ]
+      }
+    }
+  ],
+  "appc.categorical_distribution_and_event_mass": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "event_ids": [
+          7,
+          11
+        ],
+        "masses_bps": [
+          8000,
+          1500,
+          500
+        ],
+        "target_id": 3,
+        "vocabulary_ids": [
+          11,
+          3,
+          7
+        ]
+      }
+    }
+  ],
+  "appc.categorical_information_measures": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "p_masses_bps": [
+          10000,
+          0,
+          0
+        ],
+        "q_masses_bps": [
+          8000,
+          1500,
+          500
+        ],
+        "target_id": 11,
+        "vocabulary_ids": [
+          11,
+          3,
+          7
+        ]
+      }
+    }
+  ],
+  "appc.joint_marginal_and_conditional_mass": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "joint_masses_bps": [
+          [
+            1500,
+            500,
+            0
+          ],
+          [
+            1000,
+            2500,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            500,
+            1000,
+            3000
+          ]
+        ],
+        "x_ids": [
+          11,
+          3,
+          7,
+          5
+        ],
+        "y_ids": [
+          4,
+          9,
+          2
+        ]
+      }
+    }
+  ],
+  "appc.population_and_weighted_moments": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "masses_bps": [
+          5000,
+          3000,
+          2000
+        ],
+        "values": [
+          2,
+          4,
+          10
+        ]
+      }
+    }
+  ],
+  "appc.temperature_softmax_and_greedy": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "logits": [
+          1000,
+          -1000
+        ],
+        "temperature_milli": 1,
+        "vocabulary_ids": [
+          7,
+          3
+        ]
+      }
+    }
+  ],
+  "ch01.expected_cascade_cost": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "basis_points": [
+          7000,
+          2000,
+          1000
+        ],
+        "complete_path_costs": [
+          2.0,
+          5.0,
+          20.0
+        ],
+        "cost_unit": "common-cost-unit",
+        "request_volume": 3,
+        "route_ids": [
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  ],
+  "ch01.fixed_compute_allocation": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "compute_flops": 24000.0,
+        "flops_per_parameter_token": 3.0,
+        "parameter_counts": [
+          20,
+          40
+        ],
+        "tokens_per_parameter": 20.0
+      }
+    }
+  ],
+  "ch01.gqa_swa_comparison": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "batch": 1,
+        "bytes_per_element": 2,
+        "head_dim": 64,
+        "kv_heads": 4,
+        "layers": 12,
+        "query_heads": 16,
+        "sequence_length": 512,
+        "window_size": 128
+      }
+    }
+  ],
+  "ch01.kv_cache_estimator": [
+    {
+      "label": "512-token preset",
+      "preset_id": "reference_dimensions",
+      "values": {
+        "batch": 1,
+        "bytes_per_element": 2,
+        "cached_tokens": 512,
+        "head_dim": 64,
+        "kv_heads": 4,
+        "layers": 12
+      }
+    },
+    {
+      "label": "1024-token preset",
+      "preset_id": "reference_tokens_1024",
+      "values": {
+        "batch": 1,
+        "bytes_per_element": 2,
+        "cached_tokens": 1024,
+        "head_dim": 64,
+        "kv_heads": 4,
+        "layers": 12
+      }
+    }
+  ],
+  "ch01.sequential_episode_latency": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "inference_ms": [
+          200.0
+        ],
+        "other_ms": [
+          0.0
+        ],
+        "repeat_counts": [
+          100
+        ],
+        "retrieval_ms": [
+          0.0
+        ],
+        "tool_use_ms": [
+          0.0
+        ]
+      }
+    }
+  ],
+  "ch01.weight_memory_budget": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "bits_per_parameter": 4,
+        "kv_cache_bytes": 400000000,
+        "resident_parameter_count": 3000000000,
+        "runtime_bytes": 500000000,
+        "usable_budget_bytes": 4000000000,
+        "weight_overhead_bytes": 300000000
+      }
+    }
+  ],
+  "ch02.kv_cache_attention_parity": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "prefix_length": 1,
+        "rope": true,
+        "w_k": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "w_q": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "w_v": [
+          [
+            2
+          ],
+          [
+            5
+          ]
+        ],
+        "x": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  ],
+  "ch02.multi_head_causal_self_attention": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "heads": [
+          {
+            "w_k": [
+              [
+                0
+              ],
+              [
+                0
+              ]
+            ],
+            "w_q": [
+              [
+                0
+              ],
+              [
+                0
+              ]
+            ],
+            "w_v": [
+              [
+                2,
+                4
+              ],
+              [
+                6,
+                8
+              ]
+            ]
+          },
+          {
+            "w_k": [
+              [
+                1
+              ],
+              [
+                0
+              ]
+            ],
+            "w_q": [
+              [
+                0
+              ],
+              [
+                1
+              ]
+            ],
+            "w_v": [
+              [
+                1,
+                3
+              ],
+              [
+                5,
+                7
+              ]
+            ]
+          }
+        ],
+        "w_o": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        "x": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    }
+  ],
+  "ch02.position_wise_relu_ffn": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "b1": [
+          -1,
+          1,
+          1
+        ],
+        "b2": [
+          1,
+          -2
+        ],
+        "w1": [
+          [
+            1,
+            -2,
+            0
+          ],
+          [
+            2,
+            1,
+            -1
+          ]
+        ],
+        "w2": [
+          [
+            2,
+            -1
+          ],
+          [
+            -1,
+            3
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "x": [
+          [
+            1,
+            2
+          ],
+          [
+            -2,
+            -1
+          ]
+        ]
+      }
+    }
+  ],
+  "ch02.pre_norm_transformer_cell": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "b1": [
+          0,
+          0
+        ],
+        "b2": [
+          0,
+          0
+        ],
+        "ln1_beta": [
+          0,
+          0
+        ],
+        "ln1_epsilon": 3,
+        "ln1_gamma": [
+          2,
+          2
+        ],
+        "ln2_beta": [
+          0,
+          0
+        ],
+        "ln2_epsilon": 3,
+        "ln2_gamma": [
+          1,
+          1
+        ],
+        "rope": true,
+        "w1": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "w2": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "w_k": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "w_o": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "w_q": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "w_v": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "x": [
+          [
+            1,
+            -1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      }
+    }
+  ],
+  "ch02.rope_relative_position": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "key_position": 0,
+        "query_position": 1,
+        "u": [
+          1,
+          0
+        ],
+        "v": [
+          0,
+          1
+        ]
+      }
+    }
+  ],
+  "ch02.single_head_causal_self_attention": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "w_k": [
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "w_q": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "w_v": [
+          [
+            4,
+            7
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        "x": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    }
+  ],
+  "ch02.token_row_normalization": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "beta": [
+          1,
+          -1
+        ],
+        "epsilon": 3,
+        "gamma": [
+          2,
+          3
+        ],
+        "variant": "layer_norm",
+        "x": [
+          [
+            1,
+            3
+          ]
+        ]
+      }
+    }
+  ],
+  "ch03.causal_nll_entropy": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "logits": [
+          [
+            0.0,
+            0.0,
+            0.6931471805599453
+          ],
+          [
+            1.3862943611198906,
+            0.0,
+            0.0
+          ]
+        ],
+        "tokens": [
+          0,
+          2,
+          1
+        ]
+      }
+    }
+  ],
+  "ch03.checkpoint_scoring_comparison": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "correct_substeps": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "steps": [
+          0,
+          10,
+          30,
+          60
+        ],
+        "substeps": 4
+      }
+    }
+  ],
+  "ch03.feature_superposition": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "activities": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0
+          ]
+        ],
+        "dictionary": [
+          [
+            1.0,
+            0.0,
+            0.6
+          ],
+          [
+            0.0,
+            1.0,
+            -0.8
+          ]
+        ]
+      }
+    }
+  ],
+  "ch03.induction_pattern_completion": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "tokens": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          3,
+          1
+        ]
+      }
+    }
+  ],
+  "ch04.dpo_loss_diagnostic": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "beta": 2.0,
+        "dispreferred_policy": [
+          -2.0
+        ],
+        "dispreferred_reference": [
+          -1.5
+        ],
+        "preferred_policy": [
+          -0.5,
+          -1.5
+        ],
+        "preferred_reference": [
+          -1.0,
+          -2.0
+        ]
+      }
+    }
+  ],
+  "ch04.learning_rate_schedule": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "eta_max": 0.8,
+        "eta_min": 0.2,
+        "steps": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "total_steps": 6,
+        "warmup_steps": 2
+      }
+    }
+  ],
+  "ch04.minhash_lsh_comparison": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "band_count": 32,
+        "documents": [
+          "The quick brown fox jumps",
+          "The quick brown fox jumps over"
+        ],
+        "shingle_width": 3,
+        "signature_length": 128,
+        "threshold": 0.75
+      }
+    }
+  ],
+  "ch04.packed_causal_sequences": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "block_length": 8,
+        "pad_id": 0,
+        "sequences": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6
+          ]
+        ]
+      }
+    }
+  ],
+  "ch04.source_mixture_budget": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "alpha": 0.0,
+        "budget": 9,
+        "masses": [
+          0,
+          1,
+          9
+        ]
+      }
+    }
+  ],
+  "ch04.synthetic_arithmetic_verification": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "rows": [
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            6
+          ],
+          [
+            3,
+            2,
+            7
+          ],
+          [
+            4,
+            2,
+            999
+          ],
+          [
+            4,
+            2,
+            10
+          ]
+        ]
+      }
+    }
+  ],
+  "ch04.utf8_byte_tokenizer_diagnostic": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "terms": [
+          "abc",
+          "\u00e9",
+          "e\u0301",
+          "\ud83d\ude42",
+          ""
+        ]
+      }
+    }
+  ],
+  "ch05.grouped_quantization_storage": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "baseline_bytes_per_weight": 2,
+        "bits": 3,
+        "cols": 5,
+        "group_width": 3,
+        "rows": 2,
+        "scale_bytes": 2,
+        "zero_point_bytes": 1
+      }
+    }
+  ],
+  "ch05.layer_reconstruction_error": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "calibration": [
+          [
+            4.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "candidate_a": [
+          [
+            0.75
+          ],
+          [
+            1.0
+          ]
+        ],
+        "candidate_b": [
+          [
+            1.0
+          ],
+          [
+            0.5
+          ]
+        ],
+        "held_out": [
+          [
+            0.0,
+            4.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ],
+        "weights": [
+          [
+            1.0
+          ],
+          [
+            1.0
+          ]
+        ]
+      }
+    }
+  ],
+  "ch05.scalar_affine_quantization": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "qmax": 7,
+        "qmin": 0,
+        "scale": 0.5,
+        "values": [
+          -2.0,
+          -1.0,
+          -0.75,
+          0.0,
+          0.7,
+          2.6,
+          4.0
+        ],
+        "zero_point": 2
+      }
+    }
+  ],
+  "ch05.supplied_latency_summary": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "samples": [
+          0.1,
+          0.019,
+          0.018,
+          0.017,
+          0.016,
+          0.015,
+          0.014,
+          0.013,
+          0.012,
+          0.011,
+          0.01,
+          0.009,
+          0.008,
+          0.007,
+          0.006,
+          0.005,
+          0.004,
+          0.003,
+          0.002,
+          0.001
+        ]
+      }
+    }
+  ],
+  "ch05.symmetric_granularity_comparison": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "bits": 3,
+        "group_width": 2,
+        "weights": [
+          [
+            8.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            -1.0,
+            0.0
+          ]
+        ]
+      }
+    }
+  ],
+  "ch06.projected_hidden_state_matching": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "epsilon": 3,
+        "mask": [
+          true,
+          true,
+          false
+        ],
+        "projection": [
+          [
+            1,
+            -1
+          ]
+        ],
+        "student_hidden": [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ],
+        "teacher_hidden": [
+          [
+            0,
+            2
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  ],
+  "ch06.temperature_scaled_distillation": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "alpha": 0.25,
+        "mask": [
+          true,
+          true,
+          false
+        ],
+        "student_logits": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0986122886681098,
+            0.0
+          ],
+          [
+            0.0,
+            2.0
+          ]
+        ],
+        "student_vocab": [
+          10,
+          20
+        ],
+        "targets": [
+          20,
+          10,
+          20
+        ],
+        "teacher_logits": [
+          [
+            0.0,
+            2.1972245773362196
+          ],
+          [
+            1.0986122886681098,
+            0.0
+          ],
+          [
+            2.0,
+            0.0
+          ]
+        ],
+        "teacher_vocab": [
+          10,
+          20
+        ],
+        "temperature": 2
+      }
+    }
+  ],
+  "ch06.topk_bucketed_kl": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "k": 1,
+        "student_logits": [
+          1.0986122886681098,
+          0.0,
+          0.6931471805599453
+        ],
+        "student_vocab": [
+          30,
+          10,
+          20
+        ],
+        "teacher_logits": [
+          1.0986122886681098,
+          0.6931471805599453,
+          0.0
+        ],
+        "teacher_vocab": [
+          30,
+          10,
+          20
+        ],
+        "temperature": 1
+      }
+    }
+  ],
+  "ch07.capability_retention_gates": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "adapted_scores": [
+          72,
+          48,
+          5,
+          -12,
+          0.25
+        ],
+        "adapted_target": 70,
+        "base_scores": [
+          80,
+          40,
+          0,
+          -10,
+          0.5
+        ],
+        "base_target": 60,
+        "minimum_retention": 85,
+        "minimum_target_gain": 10,
+        "required_behavior": true,
+        "tiny_threshold": 1
+      }
+    }
+  ],
+  "ch07.lora_forward_merge_equivalence": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "alpha": 3,
+        "factor_a": [
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            0,
+            1,
+            -1
+          ]
+        ],
+        "factor_b": [
+          [
+            2,
+            0
+          ],
+          [
+            -1,
+            1
+          ]
+        ],
+        "inputs": [
+          [
+            1,
+            2,
+            -1
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        "w0": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            0,
+            -1,
+            1
+          ]
+        ]
+      }
+    }
+  ],
+  "ch07.weighted_lora_composition": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "alpha_1": 2,
+        "alpha_2": 3,
+        "coefficient_1": 0.5,
+        "coefficient_2": -1,
+        "factor_a1": [
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        "factor_a2": [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            -1,
+            0
+          ]
+        ],
+        "factor_b1": [
+          [
+            2
+          ],
+          [
+            -1
+          ]
+        ],
+        "factor_b2": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "inputs": [
+          [
+            1,
+            2,
+            -1
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        "w0": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            0,
+            -1,
+            1
+          ]
+        ]
+      }
+    }
+  ],
+  "ch08.bounded_retry_diagnostic": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "budget": 3,
+        "max_retries": 2,
+        "max_steps": 4,
+        "outcomes": [
+          "retryable_error",
+          "retryable_error",
+          "ok"
+        ]
+      }
+    }
+  ],
+  "ch08.mock_agent_loop": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "allow_add": true,
+        "budget": 3,
+        "max_steps": 3,
+        "scenario": "lookup_then_add"
+      }
+    }
+  ],
+  "ch08.working_context_budget_planner": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "capacity": 14,
+        "generation_reserve": 3,
+        "items": [
+          [
+            10,
+            3,
+            0
+          ],
+          [
+            20,
+            2,
+            0
+          ],
+          [
+            30,
+            5,
+            9
+          ],
+          [
+            40,
+            3,
+            5
+          ],
+          [
+            50,
+            1,
+            5
+          ],
+          [
+            60,
+            1,
+            1
+          ]
+        ],
+        "overhead": 2,
+        "required": [
+          10,
+          20
+        ]
+      }
+    }
+  ],
+  "ch09.bounded_proposal_repair": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "base_cents": 15000,
+        "discount_bps": 1500,
+        "initial_proposed_cents": 12749,
+        "max_revisions": 2,
+        "repair_budget": 2,
+        "revisions": [
+          12748,
+          12750,
+          12751
+        ]
+      }
+    }
+  ],
+  "ch09.dependency_gated_tasks": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "edges": [
+          [
+            10,
+            30
+          ],
+          [
+            20,
+            30
+          ],
+          [
+            30,
+            40
+          ]
+        ],
+        "outcomes": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "task_ids": [
+          30,
+          10,
+          20,
+          40,
+          50
+        ]
+      }
+    }
+  ],
+  "ch09.discount_proposal_verification": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "base_cents": 15000,
+        "discount_bps": 1500,
+        "proposed_final_cents": 12750
+      }
+    }
+  ],
+  "ch09.masked_categorical_distribution": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "logits": [
+          0.0,
+          0.6931471805599453,
+          1.0986122886681098
+        ],
+        "mask": [
+          true,
+          false,
+          true
+        ]
+      }
+    }
+  ],
+  "ch10.bounded_timeout_recovery": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "allow_cache_reuse": true,
+        "allowed_cache_age": 4,
+        "call_budget": 2,
+        "expected_source": "s",
+        "max_attempts": 2,
+        "request_key": "k",
+        "response_script": [
+          "timeout",
+          "success"
+        ]
+      }
+    }
+  ],
+  "ch10.redacted_tool_step_trace": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "end_ms": 107,
+        "scenario": "admitted_valid_result",
+        "start_ms": 100
+      }
+    }
+  ],
+  "ch10.typed_tool_dispatch": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "arguments": {
+          "a": 17,
+          "b": 25
+        },
+        "tool_name": "add_numbers"
+      }
+    }
+  ],
+  "ch10.verified_tool_chain": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "allow_mock_notification": true,
+        "customer_id": 1,
+        "lookup_fixture": "valid",
+        "risk_fixture": "threshold"
+      }
+    }
+  ],
+  "ch11.cosine_top_k_ranking": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "candidate_ids": [
+          "tilted",
+          "aligned_b",
+          "opposite",
+          "aligned_a",
+          "orthogonal"
+        ],
+        "candidate_vectors": [
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            -1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "k": 5,
+        "query": [
+          1,
+          0
+        ]
+      }
+    }
+  ],
+  "ch11.overlapping_token_windows": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "o": 1,
+        "source_id": "src",
+        "token_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "w": 5
+      }
+    }
+  ],
+  "ch11.prefix_context_packing": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "evidence_costs": [
+          4,
+          5,
+          2
+        ],
+        "evidence_ids": [
+          "A",
+          "B",
+          "C"
+        ],
+        "generation_reserve": 4,
+        "mandatory_prompt_cost": 5,
+        "total_budget": 16
+      }
+    }
+  ],
+  "ch11.reciprocal_rank_fusion": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "k": 60,
+        "ranked_lists": [
+          [
+            "A",
+            "B",
+            "C"
+          ],
+          [
+            "B",
+            "D",
+            "A"
+          ]
+        ]
+      }
+    }
+  ],
+  "ch11.scoped_memory_read": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "as_of": 9,
+        "scope": "scope_a"
+      }
+    }
+  ],
+  "ch12.cache_latency_budget": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "hit_bps": 6000,
+        "hit_ms": 12,
+        "miss_ms": 180,
+        "target_ms": 80
+      }
+    }
+  ],
+  "ch12.circuit_breaker_simulation": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "cooldown_ticks": 3,
+        "failure_threshold": 2,
+        "requests": [
+          [
+            0,
+            "timeout"
+          ],
+          [
+            1,
+            "timeout"
+          ],
+          [
+            2,
+            "ok"
+          ],
+          [
+            3,
+            "timeout"
+          ],
+          [
+            4,
+            "ok"
+          ],
+          [
+            5,
+            "ok"
+          ]
+        ]
+      }
+    }
+  ],
+  "ch12.gateway_route_admission": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "caller_scope": " tenant-a ",
+        "correlation_id": "corr-1",
+        "input_text": " hello ",
+        "model_version": "v1",
+        "route_name": "summarize",
+        "tenant_id": "tenant-a"
+      }
+    }
+  ],
+  "ch12.latency_budget_critical_path": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "durations": [
+          15,
+          20,
+          100,
+          10
+        ],
+        "edges": [
+          [
+            "s1",
+            "s2"
+          ],
+          [
+            "s2",
+            "s3"
+          ],
+          [
+            "s3",
+            "s4"
+          ]
+        ],
+        "queue_ms": 25,
+        "retry_ms": 30,
+        "stage_ids": [
+          "s1",
+          "s2",
+          "s3",
+          "s4"
+        ]
+      }
+    }
+  ],
+  "ch12.worker_capacity_sizing": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "arrival_rate": 28,
+        "service_rate_per_worker": 8,
+        "target_utilization_bps": 7000,
+        "worker_count": 4
+      }
+    }
+  ],
+  "ch13.canary_promotion_simulation": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "baseline_id": "base-1",
+        "baseline_rollback_ready": false,
+        "candidate_id": "cand-1",
+        "evidence": [
+          {
+            "build_id": "cand-1",
+            "passed": true,
+            "stage": "validate_data"
+          },
+          {
+            "build_id": "cand-1",
+            "passed": true,
+            "stage": "test_code"
+          },
+          {
+            "build_id": "cand-1",
+            "passed": true,
+            "stage": "evaluate_model"
+          },
+          {
+            "build_id": "cand-1",
+            "passed": true,
+            "stage": "build_artifact"
+          },
+          {
+            "build_id": "cand-1",
+            "passed": true,
+            "stage": "validate_final_build"
+          },
+          {
+            "build_id": "cand-1",
+            "passed": true,
+            "stage": "authorize_canary"
+          },
+          {
+            "build_id": "cand-1",
+            "passed": true,
+            "stage": "deploy_canary"
+          },
+          {
+            "build_id": "cand-1",
+            "passed": true,
+            "stage": "verify_canary"
+          }
+        ]
+      }
+    }
+  ],
+  "ch13.dataset_snapshot_validation": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "fixture": "baseline"
+      }
+    }
+  ],
+  "ch13.feedback_coverage_drift": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "baseline": {
+          "corrections": 2,
+          "known_noncorrections": 6,
+          "pending": 2
+        },
+        "current": {
+          "corrections": 4,
+          "known_noncorrections": 4,
+          "pending": 2
+        }
+      }
+    }
+  ],
+  "ch13.registry_lineage": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "artifacts": [
+          [
+            "build",
+            "adapter",
+            "alternate"
+          ],
+          [
+            "alternate",
+            "base"
+          ],
+          [
+            "adapter",
+            "base"
+          ],
+          [
+            "base"
+          ]
+        ],
+        "target_id": "build"
+      }
+    }
+  ],
+  "ch13.release_acceptance_gate": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "cost_micro": 200,
+        "latency_ms": 120,
+        "maximum_cost_micro": 200,
+        "maximum_latency_ms": 120,
+        "maximum_memory_mib": 512,
+        "memory_mib": 512,
+        "minimum_quality_bps": 9000,
+        "minimum_reliability_bps": 9900,
+        "policy_passed": true,
+        "quality_bps": 9000,
+        "reliability_bps": 9900
+      }
+    }
+  ],
+  "ch13.release_manifest_fingerprint": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "configuration": "4444444444444444444444444444444444444444444444444444444444444444",
+        "dataset_lineage": "3333333333333333333333333333333333333333333333333333333333333333",
+        "evaluation_report": "5555555555555555555555555555555555555555555555555555555555555555",
+        "serving_specification": "6666666666666666666666666666666666666666666666666666666666666666",
+        "tokenizer": "2222222222222222222222222222222222222222222222222222222222222222",
+        "weights": "1111111111111111111111111111111111111111111111111111111111111111"
+      }
+    }
+  ],
+  "ch13.retraining_review_trigger": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "mandatory_policy_review": false,
+        "signals_bps": {
+          "business_impact": 4000,
+          "data_drift": 2000,
+          "performance_degradation": 5000,
+          "policy_urgency": 9000
+        },
+        "threshold_bps": 6000,
+        "weights_bps": {
+          "business_impact": 2500,
+          "data_drift": 2500,
+          "performance_degradation": 2500,
+          "policy_urgency": 2500
+        }
+      }
+    }
+  ],
+  "ch14.continuous_batching_simulation": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "horizon_ticks": 4,
+        "max_active": 2,
+        "requests": [
+          {
+            "arrival_tick": 0,
+            "output_tokens": 3,
+            "request_id": "A"
+          },
+          {
+            "arrival_tick": 0,
+            "output_tokens": 1,
+            "request_id": "B"
+          },
+          {
+            "arrival_tick": 1,
+            "output_tokens": 2,
+            "request_id": "C"
+          },
+          {
+            "arrival_tick": 1,
+            "output_tokens": 1,
+            "request_id": "D"
+          }
+        ]
+      }
+    }
+  ],
+  "ch14.memory_domain_capacity": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "device": {
+          "activations_mib": 512,
+          "available_mib": 8192,
+          "buffers_mib": 128,
+          "kv_per_sequence_mib": 224,
+          "runtime_mib": 256,
+          "safety_mib": 128,
+          "weights_mib": 2048
+        },
+        "host": {
+          "activations_mib": 0,
+          "available_mib": 4096,
+          "buffers_mib": 0,
+          "kv_per_sequence_mib": 0,
+          "runtime_mib": 0,
+          "safety_mib": 0,
+          "weights_mib": 0
+        }
+      }
+    }
+  ],
+  "ch14.synthetic_stream_metrics": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "close_ms": 190,
+        "events": [
+          {
+            "kind": "metadata",
+            "timestamp_ms": 105
+          },
+          {
+            "kind": "heartbeat",
+            "timestamp_ms": 108
+          },
+          {
+            "kind": "token",
+            "timestamp_ms": 112
+          },
+          {
+            "kind": "token",
+            "timestamp_ms": 142
+          },
+          {
+            "kind": "token",
+            "timestamp_ms": 177
+          }
+        ],
+        "submission_ms": 100
+      }
+    }
+  ],
+  "ch14.windowed_token_throughput": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "requests": [
+          {
+            "emissions": [
+              99,
+              100,
+              150,
+              200,
+              201
+            ],
+            "request_id": "A"
+          },
+          {
+            "emissions": [
+              100,
+              100,
+              199
+            ],
+            "request_id": "B"
+          }
+        ],
+        "window_end_ms": 200,
+        "window_start_ms": 100
+      }
+    }
+  ],
+  "ch15.context_authority_gate": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "entries": [
+          {
+            "entry_id": "e1",
+            "origin": "control_plane",
+            "relevant": false,
+            "role": "instruction"
+          },
+          {
+            "entry_id": "e2",
+            "origin": "retrieved_document",
+            "relevant": true,
+            "role": "instruction"
+          },
+          {
+            "entry_id": "e3",
+            "origin": "retrieved_document",
+            "relevant": true,
+            "role": "evidence"
+          },
+          {
+            "entry_id": "e4",
+            "origin": "tool_result",
+            "relevant": false,
+            "role": "evidence"
+          },
+          {
+            "entry_id": "e5",
+            "origin": "control_plane",
+            "relevant": true,
+            "role": "evidence"
+          }
+        ]
+      }
+    }
+  ],
+  "ch15.expected_additive_risk": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "modes": [
+          {
+            "impact_units": 10,
+            "mode_id": "a",
+            "probability_bps": 1000
+          },
+          {
+            "impact_units": 5,
+            "mode_id": "b",
+            "probability_bps": 2000
+          }
+        ]
+      }
+    }
+  ],
+  "ch15.schema_violation_rate": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "invalid_responses": 11,
+        "total_responses": 100
+      }
+    }
+  ],
+  "ch15.slice_error_rate_comparison": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "slices": [
+          {
+            "error_count": 2,
+            "sample_count": 100,
+            "slice_id": "A"
+          },
+          {
+            "error_count": 3,
+            "sample_count": 10,
+            "slice_id": "B"
+          }
+        ]
+      }
+    }
+  ],
+  "ch15.ticket_action_review_gate": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "proposal": {
+          "action": "classify",
+          "priority": "low",
+          "requires_human_review": false,
+          "ticket_id": "T-1"
+        },
+        "review": "none",
+        "role": "viewer"
+      }
+    }
+  ],
+  "ch16.bounded_workflow_simulation": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "deadline_ticks": 10,
+        "execution_budget": 5,
+        "execution_cost": 5,
+        "stages": [
+          {
+            "duration_ticks": 2,
+            "success": true
+          },
+          {
+            "duration_ticks": 3,
+            "success": true
+          },
+          {
+            "duration_ticks": 4,
+            "success": true
+          },
+          {
+            "duration_ticks": 1,
+            "success": true
+          }
+        ]
+      }
+    }
+  ],
+  "ch16.constrained_policy_selection": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "candidates": [
+          {
+            "cost_units": 10,
+            "latency_ms": 100,
+            "passes_required_gate": true,
+            "policy_id": "a",
+            "risk_units": 4,
+            "utility_units": 8
+          },
+          {
+            "cost_units": 9,
+            "latency_ms": 90,
+            "passes_required_gate": true,
+            "policy_id": "b",
+            "risk_units": 3,
+            "utility_units": 9
+          },
+          {
+            "cost_units": 11,
+            "latency_ms": 80,
+            "passes_required_gate": true,
+            "policy_id": "c",
+            "risk_units": 2,
+            "utility_units": 12
+          },
+          {
+            "cost_units": 5,
+            "latency_ms": 50,
+            "passes_required_gate": false,
+            "policy_id": "d",
+            "risk_units": 1,
+            "utility_units": 15
+          },
+          {
+            "cost_units": 10,
+            "latency_ms": 100,
+            "passes_required_gate": true,
+            "policy_id": "e",
+            "risk_units": 4,
+            "utility_units": 9
+          }
+        ],
+        "max_cost_units": 10,
+        "max_latency_ms": 100,
+        "max_risk_units": 4
+      }
+    }
+  ],
+  "ch16.gated_e2e_composite_score": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "metrics_bps": {
+          "cost": 2000,
+          "latency": 3000,
+          "memory_quality": 7000,
+          "policy_compliance": 10000,
+          "task_success": 9000,
+          "tool_reliability": 8000
+        },
+        "required_gates": {
+          "authorization": true,
+          "privacy": true,
+          "safety": true
+        },
+        "weights_bps": {
+          "cost": 1000,
+          "latency": 1000,
+          "memory_quality": 2000,
+          "policy_compliance": 3000,
+          "task_success": 3000,
+          "tool_reliability": 2000
+        }
+      }
+    }
+  ],
+  "ch16.independent_stage_reliability": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "stages": [
+          9800,
+          9500,
+          9700,
+          9600
+        ]
+      }
+    }
+  ],
+  "ch16.staged_etl_simulation": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "final_check_passed": true,
+        "source_values": [
+          2,
+          -1,
+          0
+        ],
+        "steps": [
+          {
+            "delta_units": 3,
+            "step_check_passed": true,
+            "step_id": "a"
+          },
+          {
+            "delta_units": -2,
+            "step_check_passed": true,
+            "step_id": "b"
+          },
+          {
+            "delta_units": 5,
+            "step_check_passed": true,
+            "step_id": "c"
+          }
+        ]
+      }
+    }
+  ],
+  "ch17.latency_penalized_episode_score": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "final_success": true,
+        "latency_ref_ms": 5000,
+        "mandatory_constraints_met": true,
+        "quality_bps": {
+          "consistency": 7000,
+          "plan": 8000,
+          "retrieval": 9000,
+          "tool": 6000
+        },
+        "total_latency_ms": 2500,
+        "weights_bps": {
+          "consistency": 2000,
+          "latency": 1000,
+          "plan": 2000,
+          "retrieval": 2000,
+          "success": 3000,
+          "tool": 1000
+        }
+      }
+    }
+  ],
+  "ch17.plan_adherence": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "required_checkpoint_ids": [
+          "A",
+          "B",
+          "C"
+        ],
+        "steps": []
+      }
+    }
+  ],
+  "ch17.repeated_run_consistency": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "pairs": [
+          {
+            "run_a_id": "c",
+            "run_b_id": "a",
+            "similarity_bps": 8000
+          },
+          {
+            "run_a_id": "c",
+            "run_b_id": "b",
+            "similarity_bps": 7000
+          },
+          {
+            "run_a_id": "b",
+            "run_b_id": "a",
+            "similarity_bps": 9000
+          }
+        ],
+        "run_ids": [
+          "a",
+          "b",
+          "c"
+        ],
+        "task_id": "t1"
+      }
+    }
+  ],
+  "ch17.retrieval_ranking_metrics": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "k": 5,
+        "queries": [
+          {
+            "query_id": "q1",
+            "relevant_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "retrieved_ids": [
+              "x",
+              "a",
+              "a",
+              "b",
+              "y",
+              "c"
+            ]
+          },
+          {
+            "query_id": "q2",
+            "relevant_ids": [
+              "z"
+            ],
+            "retrieved_ids": [
+              "z",
+              "z"
+            ]
+          },
+          {
+            "query_id": "q3",
+            "relevant_ids": [
+              "a"
+            ],
+            "retrieved_ids": [
+              "x",
+              "y",
+              "w",
+              "v",
+              "u",
+              "a"
+            ]
+          },
+          {
+            "query_id": "q4",
+            "relevant_ids": [],
+            "retrieved_ids": [
+              "p"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "ch17.weighted_episode_success": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "episodes": []
+      }
+    }
+  ],
+  "ch18.bounded_proposal_validation": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "divisor": 4,
+        "max_attempts": 4,
+        "max_value": 16,
+        "min_value": 10,
+        "proposals": [
+          17,
+          11,
+          12,
+          16
+        ]
+      }
+    }
+  ],
+  "ch18.constrained_route_selection": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "candidates": [
+          {
+            "available": true,
+            "is_local": true,
+            "latency_ms": 90,
+            "memory_mib": 512,
+            "peak_power_mw": 18000,
+            "quality_bps": 8400,
+            "route_id": "generalist",
+            "thermal_load_units": 70
+          },
+          {
+            "available": true,
+            "is_local": true,
+            "latency_ms": 160,
+            "memory_mib": 400,
+            "peak_power_mw": 15000,
+            "quality_bps": 9200,
+            "route_id": "expert",
+            "thermal_load_units": 60
+          }
+        ],
+        "max_latency_ms": 120,
+        "max_memory_mib": 512,
+        "max_peak_power_mw": 18000,
+        "max_thermal_load_units": 70,
+        "require_local": true
+      }
+    }
+  ],
+  "ch18.hardware_cost_tradeoff": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "designs": [
+          {
+            "admissible": true,
+            "design_id": "A",
+            "energy": 40,
+            "latency": 100,
+            "memory": 30,
+            "reliability_penalty": 12
+          },
+          {
+            "admissible": true,
+            "design_id": "B",
+            "energy": 52,
+            "latency": 80,
+            "memory": 34,
+            "reliability_penalty": 10
+          },
+          {
+            "admissible": true,
+            "design_id": "C",
+            "energy": 60,
+            "latency": 90,
+            "memory": 40,
+            "reliability_penalty": 12
+          }
+        ],
+        "weights_bps": {
+          "energy": 2000,
+          "latency": 5000,
+          "memory": 2000,
+          "reliability_penalty": 1000
+        }
+      }
+    }
+  ],
+  "ch18.team_latency_proxy": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "agents": [
+          {
+            "agent_id": "a",
+            "processing_ms": 120
+          },
+          {
+            "agent_id": "b",
+            "processing_ms": 70
+          },
+          {
+            "agent_id": "c",
+            "processing_ms": 90
+          }
+        ],
+        "communications": [
+          {
+            "communication_ms": 20,
+            "receiver_id": "b",
+            "sender_id": "a"
+          },
+          {
+            "communication_ms": 15,
+            "receiver_id": "c",
+            "sender_id": "b"
+          },
+          {
+            "communication_ms": 10,
+            "receiver_id": "c",
+            "sender_id": "a"
+          }
+        ]
+      }
+    }
+  ],
+  "ch18.utility_per_joule": [
+    {
+      "label": "Reader preset",
+      "preset_id": "reader",
+      "values": {
+        "average_power_mw": 18000,
+        "dimensions": [
+          {
+            "dimension_id": "d1",
+            "score_bps": 8200,
+            "weight_bps": 4000
+          },
+          {
+            "dimension_id": "d2",
+            "score_bps": 9100,
+            "weight_bps": 3500
+          },
+          {
+            "dimension_id": "d3",
+            "score_bps": 7600,
+            "weight_bps": 2500
+          }
+        ],
+        "duration_ms": 2500
+      }
+    }
+  ]
+}
