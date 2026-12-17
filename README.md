@@ -6,63 +6,45 @@ Browser companion for the Mode A experiments in *Ultimate Transformer Models for
 
 The lab is covered by the MIT license in `LICENSE`. Copyright (c) 2026 ava-orange-education.
 
-## Verified on Windows 11 with Ubuntu on WSL2
+## Quick start
 
-These commands were run on Ubuntu under WSL2, CPython 3.12, with [uv](https://docs.astral.sh/uv/). Do not set `PYTHONPATH`.
+Run the commands below in a Linux terminal. On Windows 11, use the Ubuntu terminal in [WSL2](https://learn.microsoft.com/windows/wsl/install). Then open the lab in your regular browser on the same computer. The setup has been tested on Ubuntu in WSL2 and on Linux with Chromium.
 
-### Get the source
+### 1. Check the prerequisites
 
-In the Ubuntu terminal, clone the repository and enter its directory:
+Have Git and [uv](https://docs.astral.sh/uv/getting-started/installation/) available in your terminal. The project uses Python 3.12. If you need that version, run `uv python install 3.12`. The first setup needs an internet connection to clone the repository and download dependencies.
+
+### 2. Clone and install
 
 ```bash
 git clone https://github.com/ava-orange-education/Mastering-Small-Language-Models-for-Agentic-AI.git
 cd Mastering-Small-Language-Models-for-Agentic-AI
-```
-
-To try pull request #1 before it is merged, add `--branch companion-lab-mode-a-0.1.0` after `git clone`. Run the installation and startup commands below from the repository directory.
-
-### Install with the local uv cache
-
-This path was run in this checkout with the machine’s existing uv cache. `uv sync` reused cached wheels and did not need a download for packages already present.
-
-```bash
 uv sync --frozen --extra ui --no-dev
 ```
 
-`uv.lock` is the reproducible lock. `--frozen` refuses to update it. The `ui` extra installs Streamlit and Plotly.
+This creates `.venv` and installs the dependencies from `uv.lock`, including Streamlit and Plotly. Run the remaining commands from this repository directory.
 
-### Install with an empty uv cache
-
-This path was run with `UV_CACHE_DIR` pointed at a new empty directory and `UV_PROJECT_ENVIRONMENT` pointed at `/tmp/utm-empty-venv`, so the download did not replace the cache-backed `.venv`. uv fetched the locked wheels, installed the same 40 packages, and imported `utm_lab` 0.1.0 from this checkout. On a fresh clone the same install is:
+### 3. Start the lab
 
 ```bash
-UV_CACHE_DIR=/tmp/utm-empty-uv-cache uv sync --frozen --extra ui --no-dev
-```
-
-Use a fresh empty directory for `UV_CACHE_DIR`. An offline install (`UV_OFFLINE=1`) works only when the cache already contains the locked wheels. That offline command was the local-cache check above, not the empty-cache check.
-
-`requirements.txt` is the hashed export of the same frozen `ui` extra, without the project itself. It records the dependency set used when the qualified wheel was installed. Installing from this source uses `uv sync` above, not that file.
-
-## Start the lab
-
-From this directory, after the install:
-
-```bash
-env -u PYTHONPATH STREAMLIT_BROWSER_GATHER_USAGE_STATS=false \
-  .venv/bin/streamlit run \
-  "$(env -u PYTHONPATH .venv/bin/python -c 'import pathlib, utm_lab; print(pathlib.Path(utm_lab.__file__).resolve().parent / "ui" / "app.py")')" \
+env -u PYTHONPATH .venv/bin/streamlit run src/utm_lab/ui/app.py \
   --server.headless true --server.address 127.0.0.1 --server.port 8765 \
   --browser.gatherUsageStats false
 ```
 
-Open http://127.0.0.1:8765 in a browser on the same machine.
+Wait for Streamlit to print the local URL, then open [http://127.0.0.1:8765](http://127.0.0.1:8765) in your browser. Keep the terminal open while you use the lab. If port `8765` is already in use, change `--server.port 8765` to an available port and open the matching URL. Press **Ctrl+C** in the terminal to stop the server. To use the lab again, return to the repository directory and repeat the start command.
 
-1. Leave **Unit** on `1. Chapter_01` — Compact Models in the Post-Scaling Era.
-2. Leave **Experiment** on `KV cache estimator — ch01.kv_cache_estimator`. The 512-token preset is already loaded. Loading it does not run the experiment.
-3. Press **Run**. The committed result is `kv_cache_bytes` 6291456 and `kv_cache_mib` 6.0.
-4. Choose **1024-token preset**, then **Run**. The committed result is `kv_cache_bytes` 12582912 and `kv_cache_mib` 12.0.
+## Run your first experiment
 
-Choosing another unit or experiment loads its preset and does not submit a run. **Reset to preset** restores the draft. **Run** submits only the draft on screen.
+1. Leave **Unit** on `1. Chapter_01` and **Experiment** on `KV cache estimator — ch01.kv_cache_estimator`. The 512-token preset is already loaded.
+2. Click **Run**. The expected KV-cache payload is **6,291,456 bytes (6 MiB)**.
+3. Select **1024-token preset**, then click **Run** again. The expected result is **12,582,912 bytes (12 MiB)**.
+
+To explore another topic, choose its **Unit** and **Experiment**. You can run the included preset as is or edit the input fields first. Choosing a preset or editing an input prepares a draft. **Run** executes that draft, and **Reset to preset** restores the active preset values. To save a completed result, select it, click **Export JSON**, and use the download button.
+
+## Offline use
+
+After installation, the experiments run locally on the supplied or edited inputs. To reinstall without internet access, the dependencies must already be in your uv cache. In that case run `uv sync --offline --frozen --extra ui --no-dev`.
 
 ## Optional Python examples
 
@@ -70,21 +52,15 @@ Choosing another unit or experiment loads its preset and does not submit a run. 
 env -u PYTHONPATH .venv/bin/python examples/preview_exercises.py kv
 ```
 
-Expected output:
-
-```text
-kv cached_tokens=512 bytes=6291456 mib=6.0 cached_tokens=1024 bytes=12582912 mib=12.0
-```
-
-The same script also runs `attention`, `nll`, and `softmax`.
+The `kv` example prints the same 512- and 1024-token results. You can also pass `attention`, `nll`, or `softmax`.
 
 ## Tests
 
-The synthetic tests are under `tests/`. They do not need the book manuscript, figures, or a private knowledge base.
+To run the optional UI tests, install the development dependencies and run pytest from the repository directory:
 
 ```bash
 uv sync --frozen --extra ui --group dev
 env -u PYTHONPATH .venv/bin/python -m pytest tests/ui -q
 ```
 
-The UI route test covers all 103 experiments. On the qualified source this checkout was copied from, that run was 103 passed and 0 failed.
+The UI tests include a preset run for each of the 103 experiments.
