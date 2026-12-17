@@ -2,13 +2,24 @@
 
 Browser companion for the Mode A experiments in *Ultimate Transformer Models for Compact and Agentic AI Systems*. The source is in the AVA repository [Mastering-Small-Language-Models-for-Agentic-AI](https://github.com/ava-orange-education/Mastering-Small-Language-Models-for-Agentic-AI).
 
-The lab lists 21 units, from Chapter 1 through Chapter 18 and then Appendix A, B, and C. Each of the 103 Mode A experiments has a packaged synthetic preset, editable inputs, and a Run button. Mode B, Mode C, model weights, and notebooks are not part of this tree.
+**Version 0.1.0 — Mode A.** This first version includes 103 interactive experiments across all 18 chapters and three appendices. Each experiment comes with a synthetic preset, editable inputs, and a **Run** button. Modes B and C, model weights, and notebooks are outside the scope of this version.
 
 The lab is covered by the MIT license in `LICENSE`. Copyright (c) 2026 ava-orange-education.
 
 ## Verified on Windows 11 with Ubuntu on WSL2
 
 These commands were run on Ubuntu under WSL2, CPython 3.12, with [uv](https://docs.astral.sh/uv/). Do not set `PYTHONPATH`.
+
+### Get the source
+
+In the Ubuntu terminal, clone the repository and enter its directory:
+
+```bash
+git clone https://github.com/ava-orange-education/Mastering-Small-Language-Models-for-Agentic-AI.git
+cd Mastering-Small-Language-Models-for-Agentic-AI
+```
+
+To try pull request #1 before it is merged, add `--branch companion-lab-mode-a-0.1.0` after `git clone`. Run the installation and startup commands below from the repository directory.
 
 ### Install with the local uv cache
 
