@@ -1,0 +1,65 @@
+# Private scientific knowledge base and architecture baselines
+resources/
+UTM_Scientific_Knowledge_Base.zip
+*Architecture_Baseline*
+*architecture_baseline*
+*Architecture-Baseline*
+*architecture-baseline*
+UTM_Architecture*.zip
+UTM_Baseline*.zip
+
+# Local virtual environments
+.venv/
+.venv-ui/
+venv/
+env/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# pytest, Ruff, and type-checker caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Build, distribution, and coverage artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.utm-local/
+MASTER_PROJECT_STATE*.md
+
+# Local environment files containing credentials
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.toml
+.streamlit/secrets.toml
+
+# Local model weights, model caches, and generated runtime artifacts
+models/
+checkpoints/
+hf_cache/
+.hf_home/
+huggingface/
+**/.cache/
+*.safetensors
+*.gguf
+*.onnx
+*.pt
+*.pth
+*.ckpt
+pytorch_model.bin
+outputs/
+runs/
+wandb/
+*.log

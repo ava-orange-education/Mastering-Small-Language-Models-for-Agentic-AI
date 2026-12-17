@@ -1,0 +1,66 @@
+"""Thin Mode A handler for independent required-stage reliability."""
+
+from utm_lab.catalog.loader import load_catalog
+from utm_lab.contracts.diagnostics import CheckEvidence
+from utm_lab.contracts.units import STAGE_EXPERIMENT_ID
+from utm_lab.estimates.independent_stage_reliability import (
+    StageReliability,
+    estimate_stage_reliability,
+    evaluate_stage_reliability,
+)
+from utm_lab.execution.ports import ExecutionContext, HandlerResult
+
+_REQUIRED = ("stage_count", "stages", "path_probability")
+_SUMMARY = "stage count, ordered probabilities, and the exact path probability hold"
+_FAIL = "the independent stage reliability failed validation"
+
+
+class IndependentStageHandler:
+    """Multiply one fixed path and check the unreduced fraction."""
+
+    def __init__(self) -> None:
+        self.calls = 0
+
+    def execute(self, context: ExecutionContext) -> HandlerResult:
+        self.calls += 1
+        if context.cancellation_requested() or context.deadline_expired():
+            return HandlerResult()
+        parameters = context.resolved_request.parameters
+        estimate = estimate_stage_reliability(parameters)
+        measured = evaluate_stage_reliability(parameters)
+        return HandlerResult(outputs=estimate.outputs, checks=_passed_checks(estimate, measured))
+
+
+def _passed_checks(
+    estimate: StageReliability,
+    measured: StageReliability,
+) -> tuple[CheckEvidence, ...]:
+    complete = _properties_hold(estimate, measured)
+    evidence: list[CheckEvidence] = []
+    for experiment in load_catalog().discover():
+        if experiment.experiment_id != STAGE_EXPERIMENT_ID:
+            continue
+        for declared in experiment.relevant_checks:
+            if declared.scope != "per_run" or not declared.mandatory:
+                continue
+            evidence.append(
+                CheckEvidence(
+                    check_id=declared.check_id,
+                    revision=declared.revision,
+                    scope=declared.scope,
+                    status="pass" if complete else "fail",
+                    mandatory=True,
+                    expected_summary=_SUMMARY,
+                    actual_summary=_SUMMARY if complete else _FAIL,
+                    evidence_reference=estimate.evidence if complete else None,
+                    reason=None if complete else _FAIL,
+                )
+            )
+    return tuple(evidence)
+
+
+def _properties_hold(estimate: StageReliability, measured: StageReliability) -> bool:
+    present = {output.output_id for output in estimate.outputs}
+    if any(output_id not in present for output_id in _REQUIRED):
+        return False
+    return estimate == measured
